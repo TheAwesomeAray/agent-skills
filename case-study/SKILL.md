@@ -47,7 +47,13 @@ Append an entry to `log.md` after every meaningful event, **in the same turn it 
 **Evidence:** `src/Leads/LeadService.cs:40-180`, commit `a1b2c3d`
 ```
 
-**Kinds:** `goal`, `context`, `action`, `observation`, `decision`, `question`, `surprise`, `problem`, `change-of-plan`, `outcome`, `cost/time`. Leave out any field that doesn't apply.
+**Kinds:** `goal`, `context`, `action`, `observation`, `decision`, `question`, `surprise`, `problem`, `change-of-plan`, `checkpoint`, `outcome`, `cost/time`. Leave out any field that doesn't apply.
+
+**Keep two running lists at the end of the log**, updated in the same turn as the entry that changes them:
+- **Open items:** things raised but not settled (deferred decisions, unanswered questions, unchecked facts), each with the entry that raised it. Remove an item when an entry settles it, and name that entry.
+- **Gaps:** significant decisions with no stated reason (see below).
+
+These lists let a checkpoint or the final write-up find what's still open without rereading every entry.
 
 **What's meaningful:** decisions and their reasons, plans and changes to them, results of builds, tests, and runs, surprises, problems and how they were resolved, the person's judgments and corrections, the agent's recommendations and whether they were taken, and turning points. **What isn't:** routine file reads, navigation, and each small edit within a step already recorded. Keep entries short; a few lines each.
 
@@ -59,6 +65,23 @@ Append an entry to `log.md` after every meaningful event, **in the same turn it 
 **Don't steer the work.** The study observes the process; it doesn't change it. Don't suggest actions for the sake of the study, and don't interrupt the person to fill gaps unless they've said that's welcome. If recording itself affects the work (for example, the person explains a choice they'd otherwise have made silently), that's worth an entry too.
 
 **The log is the memory.** If the conversation is compacted or resumed, reread `log.md` before adding entries, and carry on the numbering.
+
+## Checkpoints: "Summarize"
+
+When the person says **"Summarize"** (or asks to summarize so far), write an interim summary without closing the record. The work continues afterward.
+
+1. **Read the log, not your memory.** Cover the entries since the last checkpoint. The first checkpoint covers everything from L-001.
+2. **Add an interim summary section to `case-study.md`,** newest first, marked **Status: draft (interim)**, titled `Interim summary N (L-x to L-y)`. It contains:
+   - **Where things stand:** the question, and anything that changed the study's scope or method since the last checkpoint.
+   - **What happened:** the main steps and turning points since the last checkpoint, each with its entries.
+   - **What was decided, and the value each decision brings:** a table of change or decision, value, and the study's criterion it serves, cumulative across checkpoints. Decisions that were later superseded are struck through, not removed.
+   - **Open items:** copied from the log's list.
+   - **Early observations:** short, each marked as whose reading it is (the person's or the agent's), and labelled "to be confirmed at the end".
+3. **Add a `checkpoint` entry** to the log naming the summary and the range it covers.
+4. **Present it briefly:** a few lines on what's new, then the link. The person workshops it if they want; their edits go into `case-study.md`, and the log stays as recorded.
+5. **A deliverable the work needs at this point** (a specification, a plan, a ticket) isn't part of the summary. If the person asks for one alongside it, write it where that work's own conventions put it, and link it from the summary.
+
+Keep a summary short enough to read in two minutes. The final write-up (section 5) draws on the checkpoints instead of starting again.
 
 ## 3. Close the record
 
