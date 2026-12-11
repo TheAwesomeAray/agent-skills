@@ -83,6 +83,19 @@ When the person says **"Summarize"** (or asks to summarize so far), write an int
 
 Keep a summary short enough to read in two minutes. The final write-up (section 5) draws on the checkpoints instead of starting again.
 
+**Every statement in a summary cites its entries** (`L-###`), so the summary can always be traced back to the record. A statement no entry supports doesn't belong in it.
+
+### Tracing a summary: "How was summary N derived?"
+
+When the person asks how a summary was derived, or for the detail behind it, build the trace from the log and the summary as written. Don't build it from memory.
+
+1. **The range:** the summary's entries (from its title and its `checkpoint` entry), and the summary before it.
+2. **The record of the range:** every entry in it, grouped into phases (for example a question thread, a design decision and the answers that led to it). For each entry give the id, kind and one line, and the full text when the person asks for detail.
+3. **The derivation:** for each statement in the summary, the entries it rests on, quoted where they're the person's words, and how they were combined.
+4. **What was left out:** entries in the range that no statement uses, and why (routine, superseded, or not yet concluded).
+
+Present the derivation one statement at a time if the person wants to examine it. If they want to keep it, write it next to the summary as `summary-N-trace.md`. The log itself stays as recorded.
+
 ## 3. Close the record
 
 When the person says the work is done, or the study should end:
