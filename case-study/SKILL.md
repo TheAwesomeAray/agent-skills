@@ -71,13 +71,13 @@ These lists let a checkpoint or the final write-up find what's still open withou
 When the person says **"Summarize"** (or asks to summarize so far), write an interim summary without closing the record. The work continues afterward.
 
 1. **Read the log, not your memory.** Cover the entries since the last checkpoint. The first checkpoint covers everything from L-001.
-2. **Add an interim summary section to `case-study.md`,** newest first, marked **Status: draft (interim)**, titled `Interim summary N (L-x to L-y)`. It contains:
+2. **Add an interim summary section to `case-study.md`,** newest first, marked **Status: draft (interim)**, titled `Interim summary N: <name> (L-x to L-y)`. **Every summary has a name** that says what the stretch of work was about, such as "Domain Name Concept Evaluation and Change". Use the name the person gives. If they don't give one, propose one and let them confirm or change it. It contains:
    - **Where things stand:** the question, and anything that changed the study's scope or method since the last checkpoint.
    - **What happened:** the main steps and turning points since the last checkpoint, each with its entries.
    - **What was decided, and the value each decision brings:** a table of change or decision, value, and the study's criterion it serves, cumulative across checkpoints. Decisions that were later superseded are struck through, not removed.
    - **Open items:** copied from the log's list.
    - **Early observations:** short, each marked as whose reading it is (the person's or the agent's), and labelled "to be confirmed at the end".
-3. **Add a `checkpoint` entry** to the log naming the summary and the range it covers.
+3. **Add a `checkpoint` entry** to the log with the summary's number, its name, and the range it covers. If a summary is named or renamed later, record that as a new entry.
 4. **Present it briefly:** a few lines on what's new, then the link. The person workshops it if they want; their edits go into `case-study.md`, and the log stays as recorded.
 5. **A deliverable the work needs at this point** (a specification, a plan, a ticket) isn't part of the summary. If the person asks for one alongside it, write it where that work's own conventions put it, and link it from the summary.
 
@@ -87,7 +87,7 @@ Keep a summary short enough to read in two minutes. The final write-up (section 
 
 ### Tracing a summary: "How was summary N derived?"
 
-When the person asks how a summary was derived, or for the detail behind it, build the trace from the log and the summary as written. Don't build it from memory.
+The person may name the summary by its number or by its name. When the person asks how a summary was derived, or for the detail behind it, build the trace from the log and the summary as written. Don't build it from memory.
 
 1. **The range:** the summary's entries (from its title and its `checkpoint` entry), and the summary before it.
 2. **The record of the range:** every entry in it, grouped into phases (for example a question thread, a design decision and the answers that led to it). For each entry give the id, kind and one line, and the full text when the person asks for detail.
